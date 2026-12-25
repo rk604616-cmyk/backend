@@ -1,0 +1,20 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/rk604616-cmyk/backend#readme",
+  "bugs": {
+    "url": "https://github.com/rk604616-cmyk/backend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rk604616-cmyk/backend.git"
+  },
+  "license": "ISC",
+  "author": "piyush",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
